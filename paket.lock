@@ -1431,7 +1431,7 @@ NUGET
       xunit.abstractions (>= 2.0.3) - restriction: >= netstandard1.1
     xunit.extensibility.execution (2.9.3)
       xunit.extensibility.core (2.9.3) - restriction: >= netstandard1.1
-    xunit.runner.visualstudio (4.0.1)
+    xunit.runner.visualstudio (4.0.2)
       Microsoft.TestPlatform.ObjectModel (>= 17.13) - restriction: >= net472
 
 GROUP Thoth
